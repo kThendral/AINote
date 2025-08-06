@@ -1,6 +1,6 @@
 # 📝 AI Note Taker for Virtual Meetings
 
-An open-source AI-powered note taker that transcribes and summarizes virtual meetings. Built using OpenAI Whisper, Hugging Face transformers, React, and FastAPI.
+An open-source AI-powered note taker that transcribes and summarizes virtual meetings. 
 
 ---
 
